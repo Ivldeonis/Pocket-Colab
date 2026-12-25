@@ -1,0 +1,67 @@
+[
+  {
+    "id": "vocal-removal",
+    "title": "Vocal Removal (Demucs)",
+    "description": "Separate vocals and background music from a song or recording.",
+    "machine": "GPU T4 recommended",
+    "file": "vocal-removal.ipynb",
+    "tags": [
+      "audio",
+      "demucs",
+      "vocals",
+      "music"
+    ]
+  },
+  {
+    "id": "whisper-transcribe",
+    "title": "Transcribe Audio (Whisper)",
+    "description": "Speech-to-text with transcript.txt and subtitles (.srt).",
+    "machine": "GPU T4 recommended",
+    "file": "whisper-transcribe.ipynb",
+    "tags": [
+      "audio",
+      "whisper",
+      "transcription",
+      "subtitles"
+    ]
+  },
+  {
+    "id": "background-removal",
+    "title": "Background Removal (rembg)",
+    "description": "Remove a photo background and save a transparent PNG.",
+    "machine": "CPU or GPU T4",
+    "file": "background-removal.ipynb",
+    "tags": [
+      "image",
+      "rembg",
+      "transparent",
+      "photo"
+    ]
+  },
+  {
+    "id": "video-to-audio",
+    "title": "Video to Audio (ffmpeg)",
+    "description": "Extract MP3 audio (plus optional 16 kHz WAV) from a video.",
+    "machine": "CPU",
+    "file": "video-to-audio.ipynb",
+    "tags": [
+      "video",
+      "audio",
+      "ffmpeg",
+      "mp3"
+    ]
+  },
+  {
+    "id": "data-charts",
+    "title": "Data & Charts Starter",
+    "description": "pandas + matplotlib starter with sample data and a saved chart.",
+    "machine": "CPU",
+    "file": "data-charts.ipynb",
+    "tags": [
+      "data",
+      "pandas",
+      "matplotlib",
+      "charts"
+    ]
+  }
+]
