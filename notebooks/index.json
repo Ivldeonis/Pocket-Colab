@@ -63,5 +63,21 @@
       "matplotlib",
       "charts"
     ]
+  },
+  {
+    "id": "qwen3.5-9b-uncensored-chat",
+    "title": "Qwen3.5-9B Uncensored Chat Site",
+    "description": "Run Qwen3.5-9B-Uncensored (llama.cpp, Q5_K_M 6.5 GB) with an Open WebUI chat site and a public OpenAI-compatible API link. Fast on a free T4.",
+    "machine": "GPU T4 recommended",
+    "file": "qwen3.5-9b-uncensored-chat.ipynb",
+    "tags": [
+      "llm",
+      "chat",
+      "qwen",
+      "gguf",
+      "llama.cpp",
+      "website",
+      "api"
+    ]
   }
 ]
